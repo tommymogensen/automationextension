@@ -1,0 +1,216 @@
+:root {
+  color-scheme: light;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 14px;
+}
+
+body {
+  margin: 0;
+  background: #f6f3ef;
+  color: #1e1e1e;
+}
+
+.app {
+  width: 320px;
+  padding: 12px;
+}
+
+h1 {
+  margin: 0 0 6px 0;
+  font-size: 18px;
+}
+
+.hint {
+  margin: 0 0 10px 0;
+  color: #444;
+}
+
+.script-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid #c9bfb5;
+  border-radius: 8px;
+  background: #fffdf9;
+  margin: 6px 0 10px 0;
+}
+
+.script-name {
+  font-weight: 600;
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.script-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.script-actions button {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 6px;
+}
+
+.palette {
+  display: flex;
+  gap: 8px;
+  margin: 6px 0 10px 0;
+}
+
+.chip {
+  padding: 6px 10px;
+  border: 1px dashed #1e1e1e;
+  border-radius: 999px;
+  background: #fff7d0;
+  cursor: grab;
+  user-select: none;
+  font-weight: 600;
+}
+
+.chip:active {
+  cursor: grabbing;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.subtle {
+  margin-top: 8px;
+  color: #444;
+  font-weight: 500;
+}
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 12px;
+  padding: 8px;
+  border: 1px solid #c9bfb5;
+  border-radius: 6px;
+  background: #fffdf9;
+  resize: vertical;
+}
+
+.steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.step {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+  border: 1px solid #c9bfb5;
+  border-radius: 8px;
+  padding: 8px;
+  background: #fffdf9;
+}
+
+.step.selected {
+  outline: 2px solid #1e1e1e;
+}
+
+.step-header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 600;
+}
+
+.step-num {
+  font-size: 12px;
+  color: #6a5b4f;
+}
+
+.step-type {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #ffe36e;
+  border: 1px solid #1e1e1e;
+  font-size: 12px;
+}
+
+.step-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  border: 1px solid #c9bfb5;
+  border-radius: 6px;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 12px;
+  background: #fff;
+}
+
+.step-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.step-actions button {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.drop-hint {
+  margin-top: 6px;
+  padding: 6px 8px;
+  border: 1px dashed #c9bfb5;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #6a5b4f;
+  background: #fbf6ee;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+button {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #1e1e1e;
+  background: #ffe36e;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffd24a;
+}
+
+.status {
+  margin-top: 8px;
+  min-height: 16px;
+  font-size: 12px;
+  color: #2a5d2a;
+}
+
+pre {
+  white-space: pre-wrap;
+  font-size: 12px;
+  background: #fffdf9;
+  border: 1px solid #c9bfb5;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+summary {
+  cursor: pointer;
+}

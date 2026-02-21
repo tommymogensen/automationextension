@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Click+Type Automator",
+  "version": "0.2.0",
+  "description": "Run saved click and typing steps on the current page.",
+  "permissions": ["storage", "tabs", "sidePanel"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Automator"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
